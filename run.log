@@ -1,0 +1,19 @@
+2026-07-07 19:59:09,334 [INFO] MLOps Batch Pipeline Job started.
+2026-07-07 19:59:09,336 [INFO] Loading configuration from config.yaml
+2026-07-07 19:59:09,337 [INFO] Config loaded and validated successfully: seed=42, window=5, version=v1
+2026-07-07 19:59:09,337 [INFO] Setting seed: 42
+2026-07-07 19:59:09,337 [INFO] Loading dataset from data.csv
+2026-07-07 19:59:09,371 [INFO] Dataset loaded successfully. Total rows loaded: 10000 (dropped 0 NaN rows).
+2026-07-07 19:59:09,372 [INFO] Calculating rolling mean on close with window size: 5
+2026-07-07 19:59:09,374 [INFO] Generating binary signals (close > rolling mean)
+2026-07-07 19:59:09,376 [INFO] Processing complete: rows_processed=10000, signal_rate=0.4991, latency_ms=42
+2026-07-07 20:05:59,128 [INFO] MLOps Batch Pipeline Job started.
+2026-07-07 20:05:59,129 [INFO] Loading configuration from config.yaml
+2026-07-07 20:05:59,130 [INFO] Config loaded and validated successfully: seed=42, window=5, version=v1
+2026-07-07 20:05:59,130 [INFO] Setting seed: 42
+2026-07-07 20:05:59,130 [INFO] Loading dataset from data.csv
+2026-07-07 20:05:59,154 [INFO] Dataset loaded successfully. Total rows loaded: 10000 (dropped 0 NaN rows).
+2026-07-07 20:05:59,154 [INFO] Calculating rolling mean on close with window size: 5
+2026-07-07 20:05:59,155 [INFO] Generating binary signals (close > rolling mean)
+2026-07-07 20:05:59,156 [INFO] Processing complete: rows_processed=10000, signal_rate=0.4990, latency_ms=127
+2026-07-07 20:05:59,156 [INFO] MLOps Batch Pipeline Job completed successfully.
